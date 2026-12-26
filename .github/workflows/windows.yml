@@ -1,0 +1,15 @@
+name: Windows
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: powershell -NoProfile -File .\src\build.ps1
+      - run: powershell -NoProfile -File .\test.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Melody-Quiz-Windows-x64
+          path: src/release/Угадай мелодию.exe

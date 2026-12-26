@@ -1,0 +1,21 @@
+**/release/
+**/Checks/
+**/Data/
+**/Новые мелодии/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.mp3
+*.mid
+*.midi
+*.wav
+*.sf2
+*.bak
+*.vtt
+*.webm
+*.m4a
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
